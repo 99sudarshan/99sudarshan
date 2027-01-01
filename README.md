@@ -11,4 +11,4 @@ Frontend engineer working with React, Next.js, TypeScript and React Native, with
 [txscope-lite](https://github.com/99sudarshan/txscope-lite): decodes blockchain transactions into readable calls, events and token transfers. It supports Ethereum and Base today, and its adapter design makes room for more chains.
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/sudarshan-timilsina-39b05723b/)
+[LinkedIn](https://www.linkedin.com/in/sudarshan-timilsina/)
